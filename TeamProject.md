@@ -10,6 +10,6 @@
 기존의 달력 형식에 하루에 목표로 한 담배 개비수와 그 날에 핀 개비수를 작성하여 성공/실패 여부를 판단하고 금연 과정을 한눈에 볼 수 있도록 구현
 
 # 문서링크
-[달력](https://github.com/smileJMJ/calendar)
+[참조 소스](https://github.com/smileJMJ/calendar)
 
 [수정후](https://github.com/21929143/calendar)
